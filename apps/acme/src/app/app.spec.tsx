@@ -1,5 +1,6 @@
 import { render } from '@testing-library/react';
 import { BrowserRouter } from 'react-router-dom';
+import { mylib } from '@acme/mylib';
 
 import App from './app';
 
@@ -11,6 +12,7 @@ describe('App', () => {
       </BrowserRouter>
     );
     expect(baseElement).toBeTruthy();
+    expect(mylib).toBeTruthy();
   });
 
   it('should have a greeting as the title', () => {
