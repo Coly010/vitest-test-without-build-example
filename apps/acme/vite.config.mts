@@ -2,7 +2,7 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-export default defineConfig(() => ({
+export default defineConfig((config) => ({
   root: import.meta.dirname,
   cacheDir: '../../node_modules/.vite/apps/acme',
   server: {
@@ -25,6 +25,9 @@ export default defineConfig(() => ({
     commonjsOptions: {
       transformMixedEsModules: true,
     },
+  },
+  resolve: {
+    conditions: ['@acme/source']
   },
   test: {
     name: '@acme/acme',

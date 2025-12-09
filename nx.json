@@ -49,9 +49,7 @@
     }
   ],
   "targetDefaults": {
-    "test": {
-      "dependsOn": ["^build"]
-    }
+
   },
   "generators": {
     "@nx/react": {
